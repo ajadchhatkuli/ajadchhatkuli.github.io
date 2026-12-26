@@ -107,7 +107,7 @@
               {% endif %}
               <div class="pub-card__body">
                 <h3 class="pub-card__title">{{ post.title }}</h3>
-                <p class="pub-card__authors">{{ post.authors }}</p>
+                {% if post.authors %}<p class="pub-card__authors">{{ post.authors }}</p>{% endif %}
                 <p class="pub-card__meta">
                   {% assign venue_str = post.venue | append: "" %}
                   {% if venue_str contains "201" or venue_str contains "202" or post.teaser %}
