@@ -8,6 +8,7 @@ authors: "Ashok Prasad Neupane*, Saugat Adhikari*, Pramish Paudel*, <strong>Ajad
 venue: "arXiv preprint"
 arxiv: https://arxiv.org/abs/2610.01789
 pdf: https://arxiv.org/pdf/2610.01789.pdf
+project: https://saugat2002.github.io/iadd/
 code: https://github.com/Saugat2002/iADD
 ---
 

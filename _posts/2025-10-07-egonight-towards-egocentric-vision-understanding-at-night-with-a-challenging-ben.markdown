@@ -8,6 +8,7 @@ authors: "Deheng Zhang, Yuqian Fu, Runyi Yang, Yang Miao, Tianwen Qian, Xu Zheng
 venue: "ICLR 2026"
 arxiv: https://arxiv.org/abs/2510.06218
 pdf: https://arxiv.org/pdf/2510.06218.pdf
+project: https://insait-institute.github.io/EgoNight/
 code: https://github.com/insait-institute/EgoNight
 ---
 
