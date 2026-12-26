@@ -8,6 +8,9 @@ authors: "Runyi Yang, Deheng Zhang, Xiaoye Wang, Kanzhi Wu, Lei Sun, <strong>Aja
 venue: "arXiv preprint"
 arxiv: https://arxiv.org/abs/2609.26795
 pdf: https://arxiv.org/pdf/2609.26795.pdf
+project: https://insait-institute.github.io/PhiRIE/
+code: https://github.com/insait-institute/PhiRIE
+video: https://youtu.be/3-YdcBh6Tbw
 ---
 
 We present φ-RIE, a Gaussian-native pipeline that converts selected objects into movable simulator assets while preserving the rest of the reconstruction. The key observation is that asset construction and source removal should be coupled: one object identity defines both the movable asset and the scene content to remove and complete.

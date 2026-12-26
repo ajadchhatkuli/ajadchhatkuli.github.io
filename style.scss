@@ -228,6 +228,11 @@ h3 { font-size: 1.25rem; font-weight: 600; }
   box-shadow: var(--card-shadow-hover);
 }
 
+.pub-card--teaser {
+  border-style: dashed;
+  border-color: var(--accent-color);
+}
+
 @media (min-width: 640px) {
   .pub-card {
     flex-direction: row;

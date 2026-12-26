@@ -1,11 +1,25 @@
-- date: June 2026
-  post: "Presented \"COM4D: Inferring Compositional 4D Scenes without Ever Seeing One\" at CVPR 2026, plus a workshop paper \"iARCS: Iterative Agentic RL for Controllable 3D Scene Generation\"."
+- date: Dec 2026
+  post: "Something new on high-fidelity depth and 3D geometry is coming soon — stay tuned!"
+- date: Dec 2026
+  post: "\"iSEE: Object Permanence Through Self-Supervision\" accepted to ICLR 2027."
+- date: Dec 2026
+  post: "Released \"Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding\" and \"GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion\" on arXiv."
+- date: Nov 2026
+  post: "\"ConeGaussian: Anti-Aliased Gaussian Ray-Tracing for Generic Central Cameras\" accepted to AAAI 2027."
+- date: Nov 2026
+  post: "\"LangStreet: Persistent Language Fields for Anchor-Decoded Street Gaussians\" accepted to 3DV 2027."
+- date: Oct 2026
+  post: "Released \"iSEE\" and \"iADD\" on arXiv."
+- date: Sep 2026
+  post: "Released \"φ-RIE\", \"ConeGaussian\", and \"LangStreet\" on arXiv."
+- date: Jun 2026
+  post: "Presented \"COM4D: Inferring Compositional 4D Scenes without Ever Seeing One\" at CVPR 2026, plus a workshop paper \"iARCS: Iterative Agentic RL for Controllable 3D Scene Generation\". Released \"SA-VIS\" on arXiv."
 - date: Jan 2026
-  post: "\"EgoNight: Towards Egocentric Vision Understanding at Night with a Challenging Benchmark\" accepted at ICLR'2026."
+  post: "\"EgoNight: Towards Egocentric Vision Understanding at Night with a Challenging Benchmark\" accepted at ICLR 2026."
 - date: Dec 2025
-  post: "\"COM4D: Inferring Compositional 4D Scenes without Ever Seeing One\" released on arxiv, codes are available at com4d.insait.ai."
+  post: "\"COM4D: Inferring Compositional 4D Scenes without Ever Seeing One\" released on arXiv, code available at com4d.insait.ai."
 - date: Oct 2025
-  post: "\"EgoNight: Towards Egocentric Vision Understanding at Night\" accepted to ICLR 2026, released on arxiv."
+  post: "\"EgoNight: Towards Egocentric Vision Understanding at Night\" released on arXiv."
 - date: Sep 2025
   post: "\"Enhancing Semantic Segmentation with Continual Self-Supervised Pre-training\" accepted to TMLR."
 - date: Mar 2025

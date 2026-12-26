@@ -8,6 +8,8 @@ authors: "Ahmet Berke Gokmen, <strong>Ajad Chhatkuli</strong>, Luc Van Gool, Dan
 venue: "CVPR 2026"
 arxiv: https://arxiv.org/abs/2512.05272
 pdf: https://arxiv.org/pdf/2512.05272.pdf
+project: https://com4d.insait.ai
+code: https://github.com/insait-institute/COM4D
 ---
 
 We propose COM4D (Compositional 4D), a method that consistently and jointly predicts the structure and spatio-temporal configuration of 4D/3D objects using only static multi-object or dynamic single object supervision. 
